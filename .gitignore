@@ -1,0 +1,6 @@
+/terraform-provider-truefoundry
+/dist/
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
