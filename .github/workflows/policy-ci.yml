@@ -1,0 +1,12 @@
+# managed-by: policy-system
+# Do not edit. Distributed by the policy system; changes are overwritten on the next apply.
+# Owned by Pack CI/CD. Questions or failures: #proj-ci-policy-system (https://fetchrewards.slack.com/archives/C0B1AMUFQNM)
+name: CODEOWNERS Check
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  ci:
+    name: "codeowners"
+    uses: fetch-rewards/common-workflows/.github/workflows/codeowners-check.yml@main
