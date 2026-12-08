@@ -9,4 +9,4 @@ permissions:
 jobs:
   ci:
     name: "codeowners"
-    uses: fetch-rewards/common-workflows/.github/workflows/codeowners-check.yml@main
+    uses: fetch-rewards/common-workflows/.github/workflows/codeowners-check.yml@policy/codeowners_check/v1
